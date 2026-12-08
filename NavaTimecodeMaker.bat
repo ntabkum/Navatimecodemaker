@@ -5,7 +5,7 @@ REM Uses "python -m" so it works even when pyinstaller is not on PATH.
 python -m pip install -r requirements.txt
 if errorlevel 1 goto :fail
 
-python -m PyInstaller --onefile --clean --name NTM tc_app_v3.py
+python -m PyInstaller --onefile --clean --name NTM tc_app_v7.py
 if errorlevel 1 goto :fail
 
 echo.
